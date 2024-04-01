@@ -1,10 +1,5 @@
 # Welcome to the hardware-docs wiki!
 
-## Table of Contents
-
-* [Overview](overview)
-* [XT90 to XT60 PCB](pcb-xt)
-
 
 
 
