@@ -1,1 +1,1 @@
-HERE IS THE FOOTER; DONT LOOK AT ME
+<div align="center">CJT-Robotics Hardware-Wiki</div>
