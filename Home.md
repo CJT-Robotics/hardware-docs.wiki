@@ -4,7 +4,7 @@
 
 * [Overview](overview)
 * Components
-  * [XT90 to XT60 PCB](pcb-xt)
+  * [XT90 to XT60 PCB][pcb-xt]
   * [LiDAR][lidar]
   * [
 
