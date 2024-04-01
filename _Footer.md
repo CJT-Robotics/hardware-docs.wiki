@@ -1,1 +1,1 @@
-By @CJT-Robotics, @Bubbletea00, @marpelt
+HERE IS THE FOOTER; DONT LOOK AT ME
