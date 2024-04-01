@@ -9,7 +9,7 @@
 
 
 
-[overview]: Home/Overview
+[overview]: overview
 [pcb-xt]: XT90-to-XT60-PCB
 
 ## Overview
