@@ -8,4 +8,4 @@
 
 
 
-[PCB-XT]: NONE
+[PCB-XT]: XT90-to-XT60-PCB
