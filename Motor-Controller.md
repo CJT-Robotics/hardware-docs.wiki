@@ -1,2 +1,3 @@
-There is no OpenSouce Documentation for the Motor Controllers we use. 
-The have been develloped by [@stefanmay](https://github.com/stefanmay).
+There is no OpenSouce Documentation for the Motor Controllers we use.
+
+They have been developed by [@stefanmay](https://github.com/stefanmay).
