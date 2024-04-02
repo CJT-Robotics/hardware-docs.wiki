@@ -12,7 +12,7 @@
 
 
 [motorcontroller]: Motor-Controller
-[overview]: (https://github.com/CJT-Robotics/hardware-docs/wiki#overview)
+[overview]: (#overview)
 [pcb-xt]: XT90-to-XT60-PCB
 [lidar]: LiDAR
 
