@@ -4,7 +4,7 @@ This PCB is custom designed by [Noah Heckel](https://github.com/Bubbletea00/). I
 
 ***
 
-## Overwiew
+## Overview
 
 The PCB has one XT90 male connector on the top (used as an input), and four XT60 female connector at the bottom (used as an output).
 
@@ -14,7 +14,7 @@ Four Fuse Holders are connected to the XT60 connectors, in order to lower the st
 
 
 
-## Electrical Circuit Diagramm
+## Electrical Circuit Diagram
 
 ![electrical circuit diagram](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/images/XT90-to-XT60-PCB/XT90-to-XT60-PCB-(2).png)
 
@@ -30,4 +30,4 @@ Four Fuse Holders are connected to the XT60 connectors, in order to lower the st
 
 
 >[!NOTE]
->We currently **DO NOT** sell any of the PCBs. You may use the [gerber files](https://github.com/CJT-Robotics/hardware-docs/tree/main/assets/gerber) or the [dxf file](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/gerber/PCB_xt90%20to%20xt60_2024-04-02.dxf) to produce them yourself. I am not liable for any resulting damages, nor any faulty files. **SO DOUBLE CHECK EVERTYING YOURSELF**. You are encouraged to contact us (<contact@cjt-robotics.de>), if you have any questions.
+>We currently **DO NOT** sell any of the PCBs. You may use the [gerber files](https://github.com/CJT-Robotics/hardware-docs/tree/main/assets/gerber) or the [dxf file](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/gerber/PCB_xt90%20to%20xt60_2024-04-02.dxf) to produce them yourself. I am not liable for any resulting damages, nor any faulty files. **SO DOUBLE CHECK EVERYTHING YOURSELF**. You are encouraged to contact us (<contact@cjt-robotics.de>), if you have any questions.
