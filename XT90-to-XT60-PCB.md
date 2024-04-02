@@ -30,4 +30,4 @@ Four Fuse Holders are connected to the XT60 connectors, in order to lower the st
 
 
 >[!NOTE]
->I currently **DO NOT** sell any of the PCBs. You may use the [gerber files](https://github.com/CJT-Robotics/hardware-docs/tree/main/assets/gerber) or the [dxf file](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/gerber/PCB_xt90%20to%20xt60_2024-04-02.dxf) to produce them yourself. I am not liable for any resulting damages, nor any faulty files. **SO DOUBLE CHECK EVERTYING YOURSELF**
+>We currently **DO NOT** sell any of the PCBs. You may use the [gerber files](https://github.com/CJT-Robotics/hardware-docs/tree/main/assets/gerber) or the [dxf file](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/gerber/PCB_xt90%20to%20xt60_2024-04-02.dxf) to produce them yourself. I am not liable for any resulting damages, nor any faulty files. **SO DOUBLE CHECK EVERTYING YOURSELF**. You are encouraged to contact me ([Noah Heckel](https://github.com/Bubbletea00/)), if you have any questions.
