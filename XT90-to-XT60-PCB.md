@@ -10,7 +10,7 @@ The PCB has one XT90 male connector on the top (used as an input), and four XT60
 
 Four Fuse Holders are connected to the XT60 connectors, in order to lower the stress on the XT90 connector. The fuse strength may be configured for its intended use.
 
-![overview image](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/images/XT90-to-XT60-PCB/XT90-to-XT60-PCB-(1).png)
+![overview image](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/images/XT90-to-XT60-PCB/XT90-to-XT60-PCB.png)
 
 
 
