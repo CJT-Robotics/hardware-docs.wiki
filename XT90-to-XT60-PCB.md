@@ -1,1 +1,1 @@
-![overview image](/assets/images/XT90-to-XT60-PCB/XT90-to-XT60-PCB-(1).png)
+![overview image](https://github.com/CJT-Robotics/hardware-docs/blob/main/assets/images/XT90-to-XT60-PCB/XT90-to-XT60-PCB-(1).png)
