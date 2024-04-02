@@ -1,2 +1,3 @@
 Documentation for the onboard LiDAR
-[YDLIDAR X4 Lidar User Manual - YDLIDAR X4 Lidar User Manual V1.3(240124).pdf](https://github.com/CJT-Robotics/hardware-docs/files/14829694/YDLIDAR.X4.Lidar.User.Manual.-.YDLIDAR.X4.Lidar.User.Manual.V1.3.240124.pdf)
+[YDLIDAR-Manual.pdf.pdf](https://github.com/CJT-Robotics/hardware-docs/blob/c8379cc3bd1843c8a7d523a1d67a28bd580b35ad/assets/PDFs/YDLIDAR-Manual.pdf)
+
