@@ -3,23 +3,35 @@
 ## Table of contents
 
 * [Overview](overview)
-* Components
-  * [XT90 to XT60 PCB][pcb-xt]
-  * [LiDAR][lidar]
-  * [MotorController][motorcontroller]
-  * [Siemens IPC]
-  * [Siemens Scalance]
-  * [Faulhaber Motors]
-  * [Suspension]
-  * [3d printed parts]
+  * [Introduction](intro)
+  * [parts](parts)
+
+*** 
+
+* [XT90 to XT60 PCB][pcb-xt]
+* [LiDAR][lidar]
+* [MotorController][motorcontroller]
+* [Siemens IPC][siemens-ipc]
+* [Siemens Scalance][siemens-scalance]
+* [Faulhaber Motors][faulhaber-motors]
+* [Suspension][suspension]
+* [3d printed parts][3d-prints]
 
 
 
+[overview]: https://github.com/CJT-Robotics/hardware-docs/wiki#overview
+[introduction]: intro
+[parts]: parts
 
 [motorcontroller]: Motor-Controller
-[overview]: https://github.com/CJT-Robotics/hardware-docs/wiki#overview
 [pcb-xt]: XT90-to-XT60-PCB
 [lidar]: LiDAR
+[siemens-ipc]: Siemens-IPC
+[siemens-scalance]: Siemens-Scanalce
+[faulhaber-motors]: Faulhaber-Motors
+[suspension]: Suspension
+[3d-prints]: 3d-Printed-Parts
+
 
 
 
