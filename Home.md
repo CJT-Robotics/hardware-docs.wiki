@@ -41,7 +41,7 @@
 
 Our Robot "Error 404" operates on a 10cm by 50cm Aluminum Baseplate, supplemented by the MakerBeam 10x10mm Aluminum construction beams. The Robot is currently limited to 6 wheels, but plans to expand to 8 or even 10 wheels exist.
 
-For more Information please refer to our website <https://cjt-robotics.de>.
+For more information please refer to our website <https://cjt-robotics.de>.
 
 
 ### Parts
