@@ -7,6 +7,11 @@
   * [XT90 to XT60 PCB][pcb-xt]
   * [LiDAR][lidar]
   * [MotorController][motorcontroller]
+  * [Siemens IPC]
+  * [Siemens Scalance]
+  * [Faulhaber Motors]
+  * [Suspension]
+  * [3d printed parts]
 
 
 
