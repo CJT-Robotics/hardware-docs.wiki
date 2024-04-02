@@ -15,7 +15,7 @@
   * [Siemens Scalance][siemens-scalance]
   * [Faulhaber Motors][faulhaber-motors]
   * [Suspension][suspension]
-  * [3d printed parts][3d-prints]
+  * [3D printed parts][3d-prints]
 
 
 
