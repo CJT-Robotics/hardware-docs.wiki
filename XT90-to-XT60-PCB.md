@@ -1,6 +1,6 @@
 # XT90 to XT60
 
-This PCB is custom designed by [Noah Heckel](https://github.com/Bubbletea00/). It is subject to the [MIT License](https://github.com/CJT-Robotics/hardware-docs/blob/main/LICENSE).
+This PCB is custom designed by [Noah Heckel](https://github.com/Bubbletea00/). It is subject to the [MIT License](https://github.com/CJT-Robotics/hardware-docs/blob/main/LICENSE.md).
 
 ***
 
