@@ -6,7 +6,7 @@
   * [Introduction](intro)
   * [parts](parts)
 
-*** 
+ 
 * Components
   * [XT90 to XT60 PCB][pcb-xt]
   * [LiDAR][lidar]
@@ -17,7 +17,8 @@
   * [Suspension][suspension]
   * [3D printed parts][3d-prints]
 
-
+***
+* [Special thanks to our sponsors][special-thanks]
 
 [overview]: https://github.com/CJT-Robotics/hardware-docs/wiki#overview
 [introduction]: intro
@@ -32,6 +33,7 @@
 [faulhaber-motors]: Faulhaber-Motors
 [suspension]: Suspension
 [3d-prints]: 3d-Printed-Parts
+[special-thanks]: special-thanks
 
 
 
