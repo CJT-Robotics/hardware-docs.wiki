@@ -30,7 +30,7 @@
 [lidar]: LiDAR
 [siemens-ipc]: Siemens-IPC
 [siemens-scalance]: Siemens-Scanalce
-[drivtrain]: Drivetrain
+[drivetrain]: Drivetrain
 [suspension]: Suspension
 [3d-prints]: 3d-Printed-Parts
 [special-thanks]: special-thanks
