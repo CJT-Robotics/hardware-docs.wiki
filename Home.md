@@ -13,7 +13,7 @@
   * [MotorController][motorcontroller]
   * [Siemens IPC][siemens-ipc]
   * [Siemens Scalance][siemens-scalance]
-  * [Faulhaber Motors][faulhaber-motors]
+  * [Drivetrain][drivetrain]
   * [Suspension][suspension]
   * [3D printed parts][3d-prints]
 
@@ -30,7 +30,7 @@
 [lidar]: LiDAR
 [siemens-ipc]: Siemens-IPC
 [siemens-scalance]: Siemens-Scanalce
-[faulhaber-motors]: Faulhaber-Motors
+[drivtrain]: Drivetrain
 [suspension]: Suspension
 [3d-prints]: 3d-Printed-Parts
 [special-thanks]: special-thanks
