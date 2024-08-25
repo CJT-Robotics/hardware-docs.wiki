@@ -1,1 +1,1 @@
-<div align="center">CJT-Robotics Hardware-Wiki</div>
+<div align="center">CJT-Robotics Hardware-Wiki <a href="mailto:contact@cjt-robotics.de">contact@cjt-robotics.de</a></div>
