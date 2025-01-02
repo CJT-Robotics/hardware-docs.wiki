@@ -9,6 +9,6 @@
 
 >[!NOTE]
 >please keep in mind that our list of sponsors may always change (25.Aug.2024).
->For a more up-to-date list, please visit [our website](cjt-robotics.de).
+>For a more up-to-date list, please visit [our website](https://cjt-robotics.de).
 
 
